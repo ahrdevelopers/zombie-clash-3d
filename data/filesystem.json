@@ -1,0 +1,19 @@
+{
+    "paks": [
+        "assets1_rE279.png",
+        "zombie_rEE70.png"
+    ],
+    "pak_sizes": {
+        "assets1_rE279.png": 7803833,
+        "zombie_rEE70.png": 7298278
+    },
+    "preload_paks": [
+        "assets1_rE279.png"
+    ],
+    "map_paks": {
+        "zombie": "zombie_rEE70.png"
+    },
+    "map_hashes": {
+        "zombie": "499619B5"
+    }
+}
